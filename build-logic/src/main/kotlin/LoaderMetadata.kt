@@ -43,7 +43,7 @@ data class ForgeMod(
 	val version: String,
 	val displayURL: String,
 	val modUrl: String,
-	val logoFile: String,
+	val iconFile: String,
 	val authors: String,
 	val logoBlur: Boolean = false,
 	val credits: String,
