@@ -1,8 +1,8 @@
-package com.example.modtemplate.platform.neoforge;
+package com.matthew.testmod.platform.neoforge;
 
 //? neoforge {
 
-/*import com.example.modtemplate.ModTemplate;
+/*import com.matthew.testmod.ModTemplate;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;

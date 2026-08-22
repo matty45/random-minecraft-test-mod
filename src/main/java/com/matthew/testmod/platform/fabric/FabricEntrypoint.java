@@ -1,8 +1,8 @@
-package com.example.modtemplate.platform.fabric;
+package com.matthew.testmod.platform.fabric;
 
 //? fabric {
 
-import com.example.modtemplate.ModTemplate;
+import com.matthew.testmod.ModTemplate;
 import dev.kikugie.fletching_table.annotation.fabric.Entrypoint;
 import net.fabricmc.api.ModInitializer;
 
